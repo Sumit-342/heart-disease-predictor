@@ -48,11 +48,11 @@ The app takes medical input parameters such as age, cholesterol, blood pressure,
 
 Heart-Disease-Predictor/
 │
-├── app.py                # Streamlit app
-├── knn.pkl              # Trained ML model
-├── scaler.pkl           # Data scaler
-├── columns.pkl          # Feature columns
-├── requirements.txt     # Dependencies
+├── app.py                
+├── knn.pkl              
+├── scaler.pkl          
+├── columns.pkl          
+├── requirements.txt     
 
 ---
 
